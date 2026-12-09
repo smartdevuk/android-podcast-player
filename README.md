@@ -8,6 +8,18 @@ Podcasts is a native Kotlin and Jetpack Compose app with warm dark and light the
 
 This is an **early preview**, not a finished store release. A fresh installation starts empty: no default subscriptions, personal recommendations, accounts, analytics or embedded API keys. Search for shows yourself, add an RSS link, or import subscriptions from another player.
 
+## Download and install
+
+**[Download the Android APK — Podcasts 0.1.1](https://github.com/smartdevuk/android-podcast-player/releases/download/v0.1.1/Podcasts-0.1.1.apk)**
+
+Requires **Android 8.0 or newer**. This is a preview build.
+
+1. Open the download link on your Android phone.
+2. Open the downloaded `Podcasts-0.1.1.apk` file.
+3. If prompted, allow your browser to install apps, then follow Android's installation prompts.
+
+[Release notes and other downloads](https://github.com/smartdevuk/android-podcast-player/releases/tag/v0.1.1)
+
 ## Features
 
 - Podcast discovery through Apple's directory, direct RSS/Atom links, and OPML subscription import/export.
